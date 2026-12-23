@@ -1,0 +1,47 @@
+# Entornos virtuales
+.venv*
+venv/
+env/
+ENV/
+
+# Python / Caché
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Variables de entorno y secretos (Square, API keys, etc.)
+.env
+.env.*
+!.env.example
+
+# Certificados y firmas electrónicas (SRI .p12 / .pfx / claves)
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+
+# Bases de datos locales y logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# XMLs generados/temporales si no quieres versionarlos
+# (descomenta si guardas facturas de prueba en alguna carpeta específica)
+# facturas_generadas/
+# xml_output/
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
